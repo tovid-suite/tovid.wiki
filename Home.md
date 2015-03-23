@@ -54,7 +54,7 @@ followed by a re-install (<code>sudo ./setup.py install</code>). See the [http:/
 
 == Platform-specific instructions ==
 
-Until the distribution-specific packages catch up to the latest release, it is recommended that you use [[#Git|git]] or the [[#Use the source | source tarball]] instead of an outdated package from your distribution.
+Until the distribution-specific packages catch up to the latest release, it is recommended that you use Git or use the source instead of an outdated package from your distribution.
 
 If you have created a tovid package, please add links/instructions above.
 
