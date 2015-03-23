@@ -30,7 +30,7 @@ from the original installation directory ('''~/Downloads/tovid-0.35.0''') as roo
 
 ## Git
 
-If you want to get the latest code directly from the development repository, you will need to install [http://git-scm.com/ git] and [http://txt2tags.sourceforge.net txt2tags] first. Assuming you want to put the tovid installer in '''~/Downloads''':
+If you want to get the latest code directly from the development repository, you will need to install [Git](http://git-scm.com) and [txt2tags](http://txt2tags.sourceforge.net) first. Assuming you want to put the tovid installer in '''~/Downloads''':
 
 ` $ cd ~/Downloads`
  `$ <nowiki>git clone https://github.com/tovid-suite/tovid.git</nowiki>`
