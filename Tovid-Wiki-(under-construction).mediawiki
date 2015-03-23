@@ -1,17 +1,15 @@
-<mainpage-leftcolumn-start gutter="50px"/>
-
 
 '''[[tovid suite|tovid]]''' is a collection of [http://www.gnu.org/copyleft/gpl.html GPL] DVD authoring tools for Linux; it can help you create your own DVDs for playback on your home DVD player. This is the '''[[Edit the wiki|tovid wiki]]''', the official homepage of tovid.
 
 [https://github.com/tovid-suite/tovid/releases/download/v0.35.0/tovid-0.35.0.tar.gz Download] the latest version and read the '''[[tovid changelog | release notes]]'''
-
-* [[#News|News]]
+*[[#News|News]]
 * [[#Intro|Intro]]
 * [[#Get|Get]]
 * [[#Help|Help]]
 * [[#Learn|Learn]]
 * [[#Contribute|Contribute]]
 * [[#Develop|Develop]]
+
 
 
 == News: ==
@@ -120,8 +118,3 @@ See [[Installing tovid]] for longer instructions, and for distribution-specific 
 
 [[File:Showcase nothing|288px]]
 [http://www.youtube.com/watch?v=y1OZhtecRpM larger size] ·   [[Making_a_DVD_with_thumbnail_menus#Nothing|learn about it]] </div>
-
-<mainpage-endcolumn />
-
-__NOTOC__
-__NOEDITSECTION__
