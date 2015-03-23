@@ -1,9 +1,7 @@
 Welcome to the tovid wiki!
 This page provides download links and instructions for installing tovid.
 
-* [[#Use the source|Use the source]]
-* [[#Git|Install from Git]]
-== Use the source ==
+    Use the source 
 
 For platform-independent installation, you can use the source '''.tar.gz'''. First install all [[tovid dependencies]], to prevent potential problems.
 
@@ -30,8 +28,7 @@ depending on your distribution (Ubuntuers should use <code>sudo</code>). You wil
 
 from the original installation directory ('''~/Downloads/{{LatestRelease}}''') as root.
 
-
-== Git ==
+    Git
 
 If you want to get the latest code directly from the development repository, you will need to install [http://git-scm.com/ git] and [http://txt2tags.sourceforge.net txt2tags] first. Assuming you want to put the tovid installer in '''~/Downloads''':
 
@@ -62,18 +59,10 @@ Check out the [[Development plans]] and [[Talk:Development plans|talk page]].
 
 Until the distribution-specific packages catch up to the latest release, it is recommended that you use [[#Git|git]] or the [[#Use the source | source tarball]] instead of an outdated package from your distribution.
 
-* [[Installing tovid/Ubuntu | Ubuntu]]
-* [[Installing_tovid/Gentoo | Gentoo]]
-* [[Installing tovid/Mandriva | Mandriva]]
-* [[Installing tovid/Slackware | Slackware]]
-* [[Installing_tovid/Freespire | Freespire]]
-* [[Installing_tovid/Cygwin | Cygwin]]
-
 Other available package formats (no instructions yet):
 
 * [http://packman.links2linux.de/ SuSE RPM repository]
 * [http://www.bennewitz.com/rpms/ Fedora Core yum enabled repository]
 
 If you have created a tovid package, please [[become a packager]] and add links/instructions above.
-[[Category:Documentation]]
-[[Category:HOWTO]]
+
