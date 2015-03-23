@@ -50,7 +50,7 @@ You should now have the latest version installed (bugs and all!) You can keep in
  `$ cd ~/Downloads/tovid`
  `$ git pull`
 
-followed by a re-install (<code>sudo ./setup.py install</code>). See the [http://git-scm.com/docs/gittutorial Official Git Tutorial] for more about dealing with git.
+followed by a re-install (<code>sudo ./setup.py install</code>). See the [Official Git Tutorial](http://git-scm.com/docs/gittutorial) for more about dealing with git.
 
 == Platform-specific instructions ==
 
