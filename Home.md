@@ -1,4 +1,8 @@
+![tovid.png](http://coach.dynu.com/images/tovid.png)
+
 Welcome to the tovid wiki!
+
+
 This page provides download links and instructions for installing tovid.
 
 ### Use the source 
