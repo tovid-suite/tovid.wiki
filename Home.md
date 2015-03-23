@@ -1,7 +1,7 @@
 Welcome to the tovid wiki!
 This page provides download links and instructions for installing tovid.
 
-    Use the source 
+## Use the source 
 
 For platform-independent installation, you can use the source '''.tar.gz'''. First install all [[tovid dependencies]], to prevent potential problems.
 
@@ -28,7 +28,7 @@ depending on your distribution (Ubuntuers should use <code>sudo</code>). You wil
 
 from the original installation directory ('''~/Downloads/{{LatestRelease}}''') as root.
 
-    Git
+## Git
 
 If you want to get the latest code directly from the development repository, you will need to install [http://git-scm.com/ git] and [http://txt2tags.sourceforge.net txt2tags] first. Assuming you want to put the tovid installer in '''~/Downloads''':
 
